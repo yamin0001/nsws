@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/QML_NSws/">
+    <file alias="qml.qrc">/Users/minagawa/nsws-src/qml.qrc</file>
+  </qresource>
+</RCC>
+

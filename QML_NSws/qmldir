@@ -1,0 +1,6 @@
+module QML_NSws
+export 1.0
+typeinfo appQML_NSws.qmltypes
+prefer :/qt/qml/QML_NSws/
+depends QtQuick
+

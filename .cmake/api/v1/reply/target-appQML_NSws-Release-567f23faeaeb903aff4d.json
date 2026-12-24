@@ -1,0 +1,3406 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "appQML_NSws.js"
+		}
+	],
+	"backtrace" : 4,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"_qt_internal_create_executable",
+			"qt6_add_executable",
+			"qt_add_executable",
+			"install",
+			"target_link_options",
+			"_qt_internal_set_wasm_export_name",
+			"_qt_internal_finalize_wasm_app",
+			"_qt_internal_finalize_executable",
+			"qt6_finalize_target",
+			"_qt_internal_add_wasm_extra_exported_methods",
+			"_qt_internal_wasm_add_target_helpers",
+			"target_link_libraries",
+			"set_target_properties",
+			"include",
+			"find_package",
+			"find_dependency",
+			"_qt_internal_find_qt_dependencies",
+			"__qt_internal_include_qml_plugin_packages",
+			"__qt_internal_include_plugin_packages",
+			"qt6_add_qml_module",
+			"qt_add_qml_module",
+			"qt6_import_qml_plugins",
+			"cmake_language",
+			"_qt_internal_set_wasm_embind_option",
+			"__qt_internal_apply_plugin_imports_finalizer_mode",
+			"qt_find_package_system_or_bundled",
+			"_qt_internal_find_third_party_dependencies",
+			"add_dependencies",
+			"_qt_internal_qml_copy_files_to_build_dir",
+			"_qt_internal_write_deferred_qmlls_build_ini_file",
+			"target_include_directories",
+			"_qt_internal_qml_type_registration",
+			"target_sources",
+			"qt6_extract_metatypes",
+			"__qt_propagate_generated_resource",
+			"_qt_internal_process_resource",
+			"qt6_add_resources",
+			"qt6_target_qml_sources",
+			"_qt_internal_expose_deferred_files_to_ide"
+		],
+		"files" : 
+		[
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Core/Qt6CoreMacros.cmake",
+			"CMakeLists.txt",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Core/Qt6WasmMacros.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Core/Qt6CoreMacros.cmake:881:EVAL",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/Qt6QmlTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/Qt6QmlConfig.cmake",
+			"build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qtc/package-manager/maintenance_tool_provider.cmake",
+			"/Users/minagawa/Qt/Tools/CMake/CMake.app/Contents/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Quick/Qt6QuickTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6LabsPlatform/Qt6LabsPlatformDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6LabsPlatform/Qt6LabsPlatformConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6LabsPlatformpluginDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6LabsPlatformpluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/QtPublicPluginHelpers.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/Qt6QmlPlugins.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Widgets/Qt6WidgetsTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick2pluginTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick2pluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlpluginTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlpluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6modelspluginTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6modelspluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquicklayoutspluginTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquicklayoutspluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2materialstylepluginTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2materialstylepluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2basicstylepluginTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2basicstylepluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktemplates2pluginTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktemplates2pluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2implpluginTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2implpluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2materialstyleimplpluginTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2materialstyleimplpluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6quickwindowTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6quickwindowConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2basicstyleimplpluginTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2basicstyleimplpluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlshapespluginTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlshapespluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Gui/Qt6QWasmIntegrationPluginTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Gui/Qt6QWasmIntegrationPluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Gui/Qt6GuiPlugins.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QmlModels/Qt6QmlModelsTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QmlModels/Qt6QmlModelsConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QmlMeta/Qt6QmlMetaTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QmlMeta/Qt6QmlMetaConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickLayouts/Qt6QuickLayoutsTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickLayouts/Qt6QuickLayoutsConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquicklayoutspluginDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickControls2Material/Qt6QuickControls2MaterialTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickControls2Material/Qt6QuickControls2MaterialConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2materialstylepluginDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickControls2/Qt6QuickControls2Targets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickControls2/Qt6QuickControls2Config.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickControlsTestUtilsPrivate/Qt6QuickControlsTestUtilsPrivateDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickControlsTestUtilsPrivate/Qt6QuickControlsTestUtilsPrivateConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6QuickControlsTestUtilsPrivatepluginDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6QuickControlsTestUtilsPrivatepluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2pluginTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2pluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickControls2Basic/Qt6QuickControls2BasicTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickControls2Basic/Qt6QuickControls2BasicConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2basicstylepluginDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickTemplates2/Qt6QuickTemplates2Targets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickTemplates2/Qt6QuickTemplates2Config.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickControls2Impl/Qt6QuickControls2ImplTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickControls2Impl/Qt6QuickControls2ImplConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6LabsStyleKit/Qt6LabsStyleKitDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6LabsStyleKit/Qt6LabsStyleKitConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6LabsStyleKitImpl/Qt6LabsStyleKitImplDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6LabsStyleKitImpl/Qt6LabsStyleKitImplConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6LabsStyleKitImplpluginDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6LabsStyleKitImplpluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickControls2MaterialStyleImpl/Qt6QuickControls2MaterialStyleImplTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickControls2MaterialStyleImpl/Qt6QuickControls2MaterialStyleImplConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2materialstyleimplpluginDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickControls2BasicStyleImpl/Qt6QuickControls2BasicStyleImplTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickControls2BasicStyleImpl/Qt6QuickControls2BasicStyleImplConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2basicstyleimplpluginDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickShapes/Qt6QuickShapesTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6QuickShapes/Qt6QuickShapesConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlshapespluginDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/Qt6QmlMacros.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/QtFindWrapHelper.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/FindWrapJpeg.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Gui/Qt6QJpegPluginDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Gui/Qt6QJpegPluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Gui/Qt6QSvgIconPluginTargets.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Gui/Qt6QSvgIconPluginConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/FindWrapHarfbuzz.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Gui/Qt6GuiDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/FindWrapFreetype.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/FindWrapPNG.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/FindWrapZLIB.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Core/Qt6CoreConfig.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6/FindWrapPCRE2.cmake",
+			"/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/cmake/Qt6Qml/Qt6QmlMacros.cmake:1189:EVAL"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 14,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 1124,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 687,
+				"parent" : 2
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 780,
+				"parent" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 53,
+				"parent" : 0
+			},
+			{
+				"file" : 1,
+				"line" : -1,
+				"parent" : 0
+			},
+			{
+				"command" : 9,
+				"file" : 3,
+				"line" : 1,
+				"parent" : 6
+			},
+			{
+				"command" : 8,
+				"file" : 0,
+				"line" : 924,
+				"parent" : 7
+			},
+			{
+				"command" : 7,
+				"file" : 0,
+				"line" : 838,
+				"parent" : 8
+			},
+			{
+				"command" : 6,
+				"file" : 2,
+				"line" : 204,
+				"parent" : 9
+			},
+			{
+				"command" : 5,
+				"file" : 2,
+				"line" : 172,
+				"parent" : 10
+			},
+			{
+				"command" : 5,
+				"file" : 2,
+				"line" : 173,
+				"parent" : 10
+			},
+			{
+				"command" : 10,
+				"file" : 2,
+				"line" : 205,
+				"parent" : 9
+			},
+			{
+				"command" : 5,
+				"file" : 2,
+				"line" : 164,
+				"parent" : 13
+			},
+			{
+				"command" : 11,
+				"file" : 2,
+				"line" : 206,
+				"parent" : 9
+			},
+			{
+				"command" : 5,
+				"file" : 2,
+				"line" : 131,
+				"parent" : 15
+			},
+			{
+				"command" : 5,
+				"file" : 2,
+				"line" : 144,
+				"parent" : 15
+			},
+			{
+				"command" : 12,
+				"file" : 0,
+				"line" : 688,
+				"parent" : 2
+			},
+			{
+				"command" : 15,
+				"file" : 1,
+				"line" : 7,
+				"parent" : 0
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 315,
+				"parent" : 19
+			},
+			{
+				"file" : 10,
+				"parent" : 20
+			},
+			{
+				"command" : 14,
+				"file" : 10,
+				"line" : 40,
+				"parent" : 21
+			},
+			{
+				"file" : 9,
+				"parent" : 22
+			},
+			{
+				"command" : 17,
+				"file" : 9,
+				"line" : 51,
+				"parent" : 23
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 24
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 25
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 26
+			},
+			{
+				"file" : 5,
+				"parent" : 27
+			},
+			{
+				"command" : 14,
+				"file" : 5,
+				"line" : 58,
+				"parent" : 28
+			},
+			{
+				"file" : 4,
+				"parent" : 29
+			},
+			{
+				"command" : 13,
+				"file" : 4,
+				"line" : 61,
+				"parent" : 30
+			},
+			{
+				"command" : 14,
+				"file" : 5,
+				"line" : 199,
+				"parent" : 28
+			},
+			{
+				"file" : 17,
+				"parent" : 32
+			},
+			{
+				"command" : 18,
+				"file" : 17,
+				"line" : 6,
+				"parent" : 33
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 15,
+				"parent" : 35
+			},
+			{
+				"command" : 14,
+				"file" : 15,
+				"line" : 40,
+				"parent" : 36
+			},
+			{
+				"file" : 14,
+				"parent" : 37
+			},
+			{
+				"command" : 17,
+				"file" : 14,
+				"line" : 22,
+				"parent" : 38
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 39
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 40
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 41
+			},
+			{
+				"file" : 13,
+				"parent" : 42
+			},
+			{
+				"command" : 14,
+				"file" : 13,
+				"line" : 40,
+				"parent" : 43
+			},
+			{
+				"file" : 12,
+				"parent" : 44
+			},
+			{
+				"command" : 17,
+				"file" : 12,
+				"line" : 51,
+				"parent" : 45
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 46
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 47
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 48
+			},
+			{
+				"file" : 10,
+				"parent" : 49
+			},
+			{
+				"command" : 14,
+				"file" : 10,
+				"line" : 55,
+				"parent" : 50
+			},
+			{
+				"file" : 11,
+				"parent" : 51
+			},
+			{
+				"command" : 13,
+				"file" : 11,
+				"line" : 61,
+				"parent" : 52
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 46
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 54
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 55
+			},
+			{
+				"file" : 19,
+				"parent" : 56
+			},
+			{
+				"command" : 14,
+				"file" : 19,
+				"line" : 55,
+				"parent" : 57
+			},
+			{
+				"file" : 18,
+				"parent" : 58
+			},
+			{
+				"command" : 13,
+				"file" : 18,
+				"line" : 61,
+				"parent" : 59
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 21,
+				"parent" : 61
+			},
+			{
+				"command" : 14,
+				"file" : 21,
+				"line" : 46,
+				"parent" : 62
+			},
+			{
+				"file" : 20,
+				"parent" : 63
+			},
+			{
+				"command" : 13,
+				"file" : 20,
+				"line" : 62,
+				"parent" : 64
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 23,
+				"parent" : 66
+			},
+			{
+				"command" : 14,
+				"file" : 23,
+				"line" : 46,
+				"parent" : 67
+			},
+			{
+				"file" : 22,
+				"parent" : 68
+			},
+			{
+				"command" : 13,
+				"file" : 22,
+				"line" : 62,
+				"parent" : 69
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 25,
+				"parent" : 71
+			},
+			{
+				"command" : 14,
+				"file" : 25,
+				"line" : 46,
+				"parent" : 72
+			},
+			{
+				"file" : 24,
+				"parent" : 73
+			},
+			{
+				"command" : 13,
+				"file" : 24,
+				"line" : 62,
+				"parent" : 74
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 27,
+				"parent" : 76
+			},
+			{
+				"command" : 14,
+				"file" : 27,
+				"line" : 46,
+				"parent" : 77
+			},
+			{
+				"file" : 26,
+				"parent" : 78
+			},
+			{
+				"command" : 13,
+				"file" : 26,
+				"line" : 62,
+				"parent" : 79
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 29,
+				"parent" : 81
+			},
+			{
+				"command" : 14,
+				"file" : 29,
+				"line" : 46,
+				"parent" : 82
+			},
+			{
+				"file" : 28,
+				"parent" : 83
+			},
+			{
+				"command" : 13,
+				"file" : 28,
+				"line" : 62,
+				"parent" : 84
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 31,
+				"parent" : 86
+			},
+			{
+				"command" : 14,
+				"file" : 31,
+				"line" : 46,
+				"parent" : 87
+			},
+			{
+				"file" : 30,
+				"parent" : 88
+			},
+			{
+				"command" : 13,
+				"file" : 30,
+				"line" : 62,
+				"parent" : 89
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 33,
+				"parent" : 91
+			},
+			{
+				"command" : 14,
+				"file" : 33,
+				"line" : 46,
+				"parent" : 92
+			},
+			{
+				"file" : 32,
+				"parent" : 93
+			},
+			{
+				"command" : 13,
+				"file" : 32,
+				"line" : 62,
+				"parent" : 94
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 35,
+				"parent" : 96
+			},
+			{
+				"command" : 14,
+				"file" : 35,
+				"line" : 46,
+				"parent" : 97
+			},
+			{
+				"file" : 34,
+				"parent" : 98
+			},
+			{
+				"command" : 13,
+				"file" : 34,
+				"line" : 62,
+				"parent" : 99
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 37,
+				"parent" : 101
+			},
+			{
+				"command" : 14,
+				"file" : 37,
+				"line" : 46,
+				"parent" : 102
+			},
+			{
+				"file" : 36,
+				"parent" : 103
+			},
+			{
+				"command" : 13,
+				"file" : 36,
+				"line" : 62,
+				"parent" : 104
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 39,
+				"parent" : 106
+			},
+			{
+				"command" : 14,
+				"file" : 39,
+				"line" : 46,
+				"parent" : 107
+			},
+			{
+				"file" : 38,
+				"parent" : 108
+			},
+			{
+				"command" : 13,
+				"file" : 38,
+				"line" : 62,
+				"parent" : 109
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 41,
+				"parent" : 111
+			},
+			{
+				"command" : 14,
+				"file" : 41,
+				"line" : 46,
+				"parent" : 112
+			},
+			{
+				"file" : 40,
+				"parent" : 113
+			},
+			{
+				"command" : 13,
+				"file" : 40,
+				"line" : 62,
+				"parent" : 114
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 43,
+				"parent" : 116
+			},
+			{
+				"command" : 14,
+				"file" : 43,
+				"line" : 46,
+				"parent" : 117
+			},
+			{
+				"file" : 42,
+				"parent" : 118
+			},
+			{
+				"command" : 13,
+				"file" : 42,
+				"line" : 62,
+				"parent" : 119
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 24
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 121
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 122
+			},
+			{
+				"file" : 47,
+				"parent" : 123
+			},
+			{
+				"command" : 14,
+				"file" : 47,
+				"line" : 196,
+				"parent" : 124
+			},
+			{
+				"file" : 46,
+				"parent" : 125
+			},
+			{
+				"command" : 19,
+				"file" : 46,
+				"line" : 13,
+				"parent" : 126
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 515,
+				"parent" : 127
+			},
+			{
+				"file" : 45,
+				"parent" : 128
+			},
+			{
+				"command" : 14,
+				"file" : 45,
+				"line" : 46,
+				"parent" : 129
+			},
+			{
+				"file" : 44,
+				"parent" : 130
+			},
+			{
+				"command" : 13,
+				"file" : 44,
+				"line" : 61,
+				"parent" : 131
+			},
+			{
+				"command" : 14,
+				"file" : 47,
+				"line" : 55,
+				"parent" : 124
+			},
+			{
+				"file" : 48,
+				"parent" : 133
+			},
+			{
+				"command" : 13,
+				"file" : 48,
+				"line" : 61,
+				"parent" : 134
+			},
+			{
+				"command" : 14,
+				"file" : 10,
+				"line" : 40,
+				"parent" : 50
+			},
+			{
+				"file" : 9,
+				"parent" : 136
+			},
+			{
+				"command" : 17,
+				"file" : 9,
+				"line" : 51,
+				"parent" : 137
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 138
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 139
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 140
+			},
+			{
+				"file" : 50,
+				"parent" : 141
+			},
+			{
+				"command" : 14,
+				"file" : 50,
+				"line" : 55,
+				"parent" : 142
+			},
+			{
+				"file" : 49,
+				"parent" : 143
+			},
+			{
+				"command" : 13,
+				"file" : 49,
+				"line" : 61,
+				"parent" : 144
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 138
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 146
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 147
+			},
+			{
+				"file" : 52,
+				"parent" : 148
+			},
+			{
+				"command" : 14,
+				"file" : 52,
+				"line" : 55,
+				"parent" : 149
+			},
+			{
+				"file" : 51,
+				"parent" : 150
+			},
+			{
+				"command" : 13,
+				"file" : 51,
+				"line" : 61,
+				"parent" : 151
+			},
+			{
+				"command" : 14,
+				"file" : 27,
+				"line" : 40,
+				"parent" : 77
+			},
+			{
+				"file" : 55,
+				"parent" : 153
+			},
+			{
+				"command" : 17,
+				"file" : 55,
+				"line" : 22,
+				"parent" : 154
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 155
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 156
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 157
+			},
+			{
+				"file" : 54,
+				"parent" : 158
+			},
+			{
+				"command" : 14,
+				"file" : 54,
+				"line" : 55,
+				"parent" : 159
+			},
+			{
+				"file" : 53,
+				"parent" : 160
+			},
+			{
+				"command" : 13,
+				"file" : 53,
+				"line" : 61,
+				"parent" : 161
+			},
+			{
+				"command" : 14,
+				"file" : 29,
+				"line" : 40,
+				"parent" : 82
+			},
+			{
+				"file" : 58,
+				"parent" : 163
+			},
+			{
+				"command" : 17,
+				"file" : 58,
+				"line" : 22,
+				"parent" : 164
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 165
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 166
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 167
+			},
+			{
+				"file" : 57,
+				"parent" : 168
+			},
+			{
+				"command" : 14,
+				"file" : 57,
+				"line" : 55,
+				"parent" : 169
+			},
+			{
+				"file" : 56,
+				"parent" : 170
+			},
+			{
+				"command" : 13,
+				"file" : 56,
+				"line" : 61,
+				"parent" : 171
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 64,
+				"parent" : 173
+			},
+			{
+				"command" : 14,
+				"file" : 64,
+				"line" : 40,
+				"parent" : 174
+			},
+			{
+				"file" : 63,
+				"parent" : 175
+			},
+			{
+				"command" : 17,
+				"file" : 63,
+				"line" : 22,
+				"parent" : 176
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 177
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 178
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 179
+			},
+			{
+				"file" : 62,
+				"parent" : 180
+			},
+			{
+				"command" : 14,
+				"file" : 62,
+				"line" : 40,
+				"parent" : 181
+			},
+			{
+				"file" : 61,
+				"parent" : 182
+			},
+			{
+				"command" : 17,
+				"file" : 61,
+				"line" : 51,
+				"parent" : 183
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 184
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 185
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 186
+			},
+			{
+				"file" : 60,
+				"parent" : 187
+			},
+			{
+				"command" : 14,
+				"file" : 60,
+				"line" : 55,
+				"parent" : 188
+			},
+			{
+				"file" : 59,
+				"parent" : 189
+			},
+			{
+				"command" : 13,
+				"file" : 59,
+				"line" : 61,
+				"parent" : 190
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 66,
+				"parent" : 192
+			},
+			{
+				"command" : 14,
+				"file" : 66,
+				"line" : 46,
+				"parent" : 193
+			},
+			{
+				"file" : 65,
+				"parent" : 194
+			},
+			{
+				"command" : 13,
+				"file" : 65,
+				"line" : 62,
+				"parent" : 195
+			},
+			{
+				"command" : 14,
+				"file" : 31,
+				"line" : 40,
+				"parent" : 87
+			},
+			{
+				"file" : 69,
+				"parent" : 197
+			},
+			{
+				"command" : 17,
+				"file" : 69,
+				"line" : 22,
+				"parent" : 198
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 199
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 200
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 201
+			},
+			{
+				"file" : 68,
+				"parent" : 202
+			},
+			{
+				"command" : 14,
+				"file" : 68,
+				"line" : 55,
+				"parent" : 203
+			},
+			{
+				"file" : 67,
+				"parent" : 204
+			},
+			{
+				"command" : 13,
+				"file" : 67,
+				"line" : 61,
+				"parent" : 205
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 46
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 207
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 208
+			},
+			{
+				"file" : 71,
+				"parent" : 209
+			},
+			{
+				"command" : 14,
+				"file" : 71,
+				"line" : 55,
+				"parent" : 210
+			},
+			{
+				"file" : 70,
+				"parent" : 211
+			},
+			{
+				"command" : 13,
+				"file" : 70,
+				"line" : 61,
+				"parent" : 212
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 638,
+				"parent" : 34
+			},
+			{
+				"file" : 79,
+				"parent" : 214
+			},
+			{
+				"command" : 14,
+				"file" : 79,
+				"line" : 40,
+				"parent" : 215
+			},
+			{
+				"file" : 78,
+				"parent" : 216
+			},
+			{
+				"command" : 17,
+				"file" : 78,
+				"line" : 22,
+				"parent" : 217
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 218
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 219
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 220
+			},
+			{
+				"file" : 77,
+				"parent" : 221
+			},
+			{
+				"command" : 14,
+				"file" : 77,
+				"line" : 40,
+				"parent" : 222
+			},
+			{
+				"file" : 76,
+				"parent" : 223
+			},
+			{
+				"command" : 17,
+				"file" : 76,
+				"line" : 51,
+				"parent" : 224
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 225
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 226
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 227
+			},
+			{
+				"file" : 75,
+				"parent" : 228
+			},
+			{
+				"command" : 14,
+				"file" : 75,
+				"line" : 40,
+				"parent" : 229
+			},
+			{
+				"file" : 74,
+				"parent" : 230
+			},
+			{
+				"command" : 17,
+				"file" : 74,
+				"line" : 51,
+				"parent" : 231
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 232
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 233
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 234
+			},
+			{
+				"file" : 73,
+				"parent" : 235
+			},
+			{
+				"command" : 14,
+				"file" : 73,
+				"line" : 55,
+				"parent" : 236
+			},
+			{
+				"file" : 72,
+				"parent" : 237
+			},
+			{
+				"command" : 13,
+				"file" : 72,
+				"line" : 61,
+				"parent" : 238
+			},
+			{
+				"command" : 14,
+				"file" : 37,
+				"line" : 40,
+				"parent" : 102
+			},
+			{
+				"file" : 82,
+				"parent" : 240
+			},
+			{
+				"command" : 17,
+				"file" : 82,
+				"line" : 22,
+				"parent" : 241
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 242
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 243
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 244
+			},
+			{
+				"file" : 81,
+				"parent" : 245
+			},
+			{
+				"command" : 14,
+				"file" : 81,
+				"line" : 55,
+				"parent" : 246
+			},
+			{
+				"file" : 80,
+				"parent" : 247
+			},
+			{
+				"command" : 13,
+				"file" : 80,
+				"line" : 61,
+				"parent" : 248
+			},
+			{
+				"command" : 14,
+				"file" : 41,
+				"line" : 40,
+				"parent" : 112
+			},
+			{
+				"file" : 85,
+				"parent" : 250
+			},
+			{
+				"command" : 17,
+				"file" : 85,
+				"line" : 22,
+				"parent" : 251
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 252
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 253
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 254
+			},
+			{
+				"file" : 84,
+				"parent" : 255
+			},
+			{
+				"command" : 14,
+				"file" : 84,
+				"line" : 55,
+				"parent" : 256
+			},
+			{
+				"file" : 83,
+				"parent" : 257
+			},
+			{
+				"command" : 13,
+				"file" : 83,
+				"line" : 61,
+				"parent" : 258
+			},
+			{
+				"command" : 14,
+				"file" : 43,
+				"line" : 40,
+				"parent" : 117
+			},
+			{
+				"file" : 88,
+				"parent" : 260
+			},
+			{
+				"command" : 17,
+				"file" : 88,
+				"line" : 22,
+				"parent" : 261
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 262
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 263
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 264
+			},
+			{
+				"file" : 87,
+				"parent" : 265
+			},
+			{
+				"command" : 14,
+				"file" : 87,
+				"line" : 55,
+				"parent" : 266
+			},
+			{
+				"file" : 86,
+				"parent" : 267
+			},
+			{
+				"command" : 13,
+				"file" : 86,
+				"line" : 61,
+				"parent" : 268
+			},
+			{
+				"command" : 21,
+				"file" : 1,
+				"line" : 18,
+				"parent" : 0
+			},
+			{
+				"command" : 20,
+				"file" : 89,
+				"line" : 1492,
+				"parent" : 270
+			},
+			{
+				"command" : 12,
+				"file" : 89,
+				"line" : 696,
+				"parent" : 271
+			},
+			{
+				"command" : 12,
+				"file" : 1,
+				"line" : 45,
+				"parent" : 0
+			},
+			{
+				"command" : 23,
+				"file" : 0,
+				"line" : 832,
+				"parent" : 8
+			},
+			{
+				"command" : 22,
+				"file" : 0,
+				"line" : 832,
+				"parent" : 274
+			},
+			{
+				"command" : 12,
+				"file" : 89,
+				"line" : 5102,
+				"parent" : 275
+			},
+			{
+				"command" : 24,
+				"file" : 2,
+				"line" : 207,
+				"parent" : 9
+			},
+			{
+				"command" : 12,
+				"file" : 2,
+				"line" : 200,
+				"parent" : 277
+			},
+			{
+				"command" : 25,
+				"file" : 0,
+				"line" : 859,
+				"parent" : 8
+			},
+			{
+				"command" : 12,
+				"file" : 16,
+				"line" : 441,
+				"parent" : 279
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 515,
+				"parent" : 127
+			},
+			{
+				"file" : 93,
+				"parent" : 281
+			},
+			{
+				"command" : 14,
+				"file" : 93,
+				"line" : 40,
+				"parent" : 282
+			},
+			{
+				"file" : 92,
+				"parent" : 283
+			},
+			{
+				"command" : 27,
+				"file" : 92,
+				"line" : 9,
+				"parent" : 284
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 36,
+				"parent" : 285
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 286
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 340,
+				"parent" : 287
+			},
+			{
+				"file" : 91,
+				"parent" : 288
+			},
+			{
+				"command" : 26,
+				"file" : 91,
+				"line" : 6,
+				"parent" : 289
+			},
+			{
+				"command" : 12,
+				"file" : 90,
+				"line" : 95,
+				"parent" : 290
+			},
+			{
+				"command" : 14,
+				"file" : 16,
+				"line" : 515,
+				"parent" : 127
+			},
+			{
+				"file" : 95,
+				"parent" : 292
+			},
+			{
+				"command" : 14,
+				"file" : 95,
+				"line" : 46,
+				"parent" : 293
+			},
+			{
+				"file" : 94,
+				"parent" : 294
+			},
+			{
+				"command" : 13,
+				"file" : 94,
+				"line" : 61,
+				"parent" : 295
+			},
+			{
+				"command" : 14,
+				"file" : 47,
+				"line" : 40,
+				"parent" : 124
+			},
+			{
+				"file" : 97,
+				"parent" : 297
+			},
+			{
+				"command" : 27,
+				"file" : 97,
+				"line" : 41,
+				"parent" : 298
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 36,
+				"parent" : 299
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 300
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 340,
+				"parent" : 301
+			},
+			{
+				"file" : 96,
+				"parent" : 302
+			},
+			{
+				"command" : 26,
+				"file" : 96,
+				"line" : 6,
+				"parent" : 303
+			},
+			{
+				"command" : 12,
+				"file" : 90,
+				"line" : 95,
+				"parent" : 304
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 36,
+				"parent" : 299
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 306
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 340,
+				"parent" : 307
+			},
+			{
+				"file" : 98,
+				"parent" : 308
+			},
+			{
+				"command" : 26,
+				"file" : 98,
+				"line" : 6,
+				"parent" : 309
+			},
+			{
+				"command" : 12,
+				"file" : 90,
+				"line" : 95,
+				"parent" : 310
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 36,
+				"parent" : 299
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 312
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 340,
+				"parent" : 313
+			},
+			{
+				"file" : 99,
+				"parent" : 314
+			},
+			{
+				"command" : 26,
+				"file" : 99,
+				"line" : 6,
+				"parent" : 315
+			},
+			{
+				"command" : 12,
+				"file" : 90,
+				"line" : 95,
+				"parent" : 316
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 24
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 318
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 333,
+				"parent" : 319
+			},
+			{
+				"file" : 102,
+				"parent" : 320
+			},
+			{
+				"command" : 14,
+				"file" : 102,
+				"line" : 44,
+				"parent" : 321
+			},
+			{
+				"file" : 101,
+				"parent" : 322
+			},
+			{
+				"command" : 27,
+				"file" : 101,
+				"line" : 40,
+				"parent" : 323
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 36,
+				"parent" : 324
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 325
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 340,
+				"parent" : 326
+			},
+			{
+				"file" : 100,
+				"parent" : 327
+			},
+			{
+				"command" : 26,
+				"file" : 100,
+				"line" : 6,
+				"parent" : 328
+			},
+			{
+				"command" : 12,
+				"file" : 90,
+				"line" : 95,
+				"parent" : 329
+			},
+			{
+				"command" : 16,
+				"file" : 8,
+				"line" : 36,
+				"parent" : 324
+			},
+			{
+				"command" : 15,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 331
+			},
+			{
+				"command" : 15,
+				"file" : 6,
+				"line" : 340,
+				"parent" : 332
+			},
+			{
+				"file" : 103,
+				"parent" : 333
+			},
+			{
+				"command" : 26,
+				"file" : 103,
+				"line" : 6,
+				"parent" : 334
+			},
+			{
+				"command" : 12,
+				"file" : 90,
+				"line" : 95,
+				"parent" : 335
+			},
+			{
+				"command" : 29,
+				"file" : 89,
+				"line" : 1049,
+				"parent" : 271
+			},
+			{
+				"command" : 28,
+				"file" : 89,
+				"line" : 3373,
+				"parent" : 337
+			},
+			{
+				"command" : 29,
+				"file" : 89,
+				"line" : 1055,
+				"parent" : 271
+			},
+			{
+				"command" : 28,
+				"file" : 89,
+				"line" : 3373,
+				"parent" : 339
+			},
+			{
+				"command" : 30,
+				"file" : 104,
+				"line" : 1,
+				"parent" : 6
+			},
+			{
+				"command" : 28,
+				"file" : 89,
+				"line" : 1474,
+				"parent" : 341
+			},
+			{
+				"command" : 32,
+				"file" : 89,
+				"line" : 914,
+				"parent" : 271
+			},
+			{
+				"command" : 31,
+				"file" : 89,
+				"line" : 4514,
+				"parent" : 343
+			},
+			{
+				"command" : 31,
+				"file" : 89,
+				"line" : 4539,
+				"parent" : 343
+			},
+			{
+				"command" : 34,
+				"file" : 89,
+				"line" : 4330,
+				"parent" : 343
+			},
+			{
+				"command" : 33,
+				"file" : 0,
+				"line" : 1717,
+				"parent" : 346
+			},
+			{
+				"command" : 33,
+				"file" : 89,
+				"line" : 4505,
+				"parent" : 343
+			},
+			{
+				"command" : 37,
+				"file" : 89,
+				"line" : 966,
+				"parent" : 271
+			},
+			{
+				"command" : 36,
+				"file" : 0,
+				"line" : 419,
+				"parent" : 349
+			},
+			{
+				"command" : 35,
+				"file" : 0,
+				"line" : 2785,
+				"parent" : 350
+			},
+			{
+				"command" : 33,
+				"file" : 0,
+				"line" : 2321,
+				"parent" : 351
+			},
+			{
+				"command" : 33,
+				"file" : 89,
+				"line" : 1013,
+				"parent" : 271
+			},
+			{
+				"command" : 38,
+				"file" : 89,
+				"line" : 1039,
+				"parent" : 271
+			},
+			{
+				"command" : 37,
+				"file" : 89,
+				"line" : 4146,
+				"parent" : 354
+			},
+			{
+				"command" : 36,
+				"file" : 0,
+				"line" : 419,
+				"parent" : 355
+			},
+			{
+				"command" : 35,
+				"file" : 0,
+				"line" : 2785,
+				"parent" : 356
+			},
+			{
+				"command" : 33,
+				"file" : 0,
+				"line" : 2321,
+				"parent" : 357
+			},
+			{
+				"command" : 33,
+				"file" : 1,
+				"line" : 32,
+				"parent" : 0
+			},
+			{
+				"command" : 39,
+				"file" : 0,
+				"line" : 915,
+				"parent" : 7
+			},
+			{
+				"command" : 33,
+				"file" : 0,
+				"line" : 2446,
+				"parent" : 360
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-O3 -DNDEBUG -std=gnu++17 -fcolor-diagnostics"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 18,
+					"define" : "QT_CORE_LIB"
+				},
+				{
+					"backtrace" : 273,
+					"define" : "QT_GUI_LIB"
+				},
+				{
+					"backtrace" : 272,
+					"define" : "QT_NETWORK_LIB"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "QT_NO_DEBUG"
+				},
+				{
+					"backtrace" : 273,
+					"define" : "QT_OPENGL_LIB"
+				},
+				{
+					"backtrace" : 272,
+					"define" : "QT_QMLINTEGRATION_LIB"
+				},
+				{
+					"backtrace" : 272,
+					"define" : "QT_QML_LIB"
+				},
+				{
+					"backtrace" : 273,
+					"define" : "QT_QUICK_LIB"
+				},
+				{
+					"backtrace" : 273,
+					"define" : "QT_WIDGETS_LIB"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 0,
+					"path" : "/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/appQML_NSws_autogen/include"
+				},
+				{
+					"backtrace" : 344,
+					"path" : "/Users/minagawa/nsws-src"
+				},
+				{
+					"backtrace" : 345,
+					"isSystem" : true,
+					"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/include/QtQml"
+				},
+				{
+					"backtrace" : 345,
+					"isSystem" : true,
+					"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/include"
+				},
+				{
+					"backtrace" : 345,
+					"isSystem" : true,
+					"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/include/QtCore"
+				},
+				{
+					"backtrace" : 345,
+					"isSystem" : true,
+					"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/mkspecs/wasm-emscripten"
+				},
+				{
+					"backtrace" : 345,
+					"isSystem" : true,
+					"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/include/QtQmlIntegration"
+				},
+				{
+					"backtrace" : 345,
+					"isSystem" : true,
+					"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/include/QtNetwork"
+				},
+				{
+					"backtrace" : 273,
+					"isSystem" : true,
+					"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/include/QtQuick"
+				},
+				{
+					"backtrace" : 273,
+					"isSystem" : true,
+					"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/include/QtGui"
+				},
+				{
+					"backtrace" : 273,
+					"isSystem" : true,
+					"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/include/QtOpenGL"
+				},
+				{
+					"backtrace" : 273,
+					"isSystem" : true,
+					"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/include/QtWidgets"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					18
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				3,
+				4,
+				6,
+				8,
+				10,
+				12,
+				14,
+				15,
+				16
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 338,
+			"id" : "appQML_NSws_copy_qml::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 340,
+			"id" : "appQML_NSws_copy_res::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 342,
+			"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "appQML_NSws_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 0,
+			"id" : "appQML_NSws_autogen::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "appQML_NSws::@6890427a1f51a3e7e1df",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 5,
+				"path" : "bin"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "/Users/minagawa/emsdk/upstream/emscripten/cache/sysroot"
+		}
+	},
+	"launchers" : 
+	[
+		{
+			"command" : "/Users/minagawa/emsdk/node/24.19.0_64bit/bin/node",
+			"type" : "emulator"
+		}
+	],
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-O3 -DNDEBUG",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 11,
+				"fragment" : "-s",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 11,
+				"fragment" : "MODULARIZE=1",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 12,
+				"fragment" : "-s",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 12,
+				"fragment" : "EXPORT_NAME=appQML_NSws_entry",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 14,
+				"fragment" : "-s",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 14,
+				"fragment" : "EXPORTED_RUNTIME_METHODS=UTF16ToString,stringToUTF16,JSEvents,specialHTMLTargets,FS,callMain",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 16,
+				"fragment" : "-s",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 16,
+				"fragment" : "INITIAL_MEMORY=50MB",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 17,
+				"fragment" : "-s",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 17,
+				"fragment" : "MAXIMUM_MEMORY=4GB",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "-s",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "MAX_WEBGL_VERSION=2",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "-s",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "STACK_SIZE=5MB",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "-s",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "ALLOW_MEMORY_GROWTH",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "-sERROR_ON_UNDEFINED_SYMBOLS=1",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "-sFETCH",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 31,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QML/objects-Release/Qml_resources_1/.qt/rcc/qrc_qmake_QML_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/objects-Release/Quick_resources_1/.qt/rcc/qrc_qmake_QtQuick_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_2/.qt/rcc/qrc_scenegraph_shaders_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_3/.qt/rcc/qrc_scenegraph_curve_shaders_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_4/.qt/rcc/qrc_scenegraph_curve_shaders_derivatives_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_5/.qt/rcc/qrc_scenegraph_curve_shaders_expanding_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_6/.qt/rcc/qrc_scenegraph_curve_shaders_lg_expanding_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_7/.qt/rcc/qrc_scenegraph_curve_shaders_rg_expanding_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_8/.qt/rcc/qrc_scenegraph_curve_shaders_cg_expanding_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_9/.qt/rcc/qrc_scenegraph_curve_shaders_lg_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_10/.qt/rcc/qrc_scenegraph_curve_shaders_lg_derivatives_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_11/.qt/rcc/qrc_scenegraph_curve_shaders_rg_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_12/.qt/rcc/qrc_scenegraph_curve_shaders_rg_derivatives_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_13/.qt/rcc/qrc_scenegraph_curve_shaders_cg_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_14/.qt/rcc/qrc_scenegraph_curve_shaders_cg_derivatives_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_15/.qt/rcc/qrc_scenegraph_curve_shaders_tf_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Quick_resources_16/.qt/rcc/qrc_scenegraph_curve_shaders_tf_derivatives_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 60,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Widgets_resources_1/.qt/rcc/qrc_qstyle_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 60,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Widgets_resources_2/.qt/rcc/qrc_qstyle1_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 60,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Widgets_resources_3/.qt/rcc/qrc_qstyle_fusion_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 60,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Widgets_resources_4/.qt/rcc/qrc_qmessagebox_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 65,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/objects-Release/qtquick2plugin_init/qtquick2plugin_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 70,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQml/objects-Release/qmlplugin_init/qmlplugin_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 75,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQml/Models/objects-Release/modelsplugin_init/modelsplugin_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 80,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Layouts/objects-Release/qquicklayoutsplugin_init/qquicklayoutsplugin_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 85,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Material/objects-Release/qtquickcontrols2materialstyleplugin_init/qtquickcontrols2materialstyleplugin_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 90,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Basic/objects-Release/qtquickcontrols2basicstyleplugin_init/qtquickcontrols2basicstyleplugin_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 95,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Templates/objects-Release/qtquicktemplates2plugin_init/qtquicktemplates2plugin_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 100,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/impl/objects-Release/qtquickcontrols2implplugin_init/qtquickcontrols2implplugin_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 105,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Material/impl/objects-Release/qtquickcontrols2materialstyleimplplugin_init/qtquickcontrols2materialstyleimplplugin_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 110,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Window/objects-Release/quickwindow_resources_1/.qt/rcc/qrc_qmake_QtQuick_Window_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 110,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Window/objects-Release/quickwindow_init/quickwindow_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 115,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Basic/impl/objects-Release/qtquickcontrols2basicstyleimplplugin_init/qtquickcontrols2basicstyleimplplugin_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 120,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Shapes/objects-Release/qmlshapesplugin_init/qmlshapesplugin_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 132,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/QWasmIntegrationPlugin_resources_1/.qt/rcc/qrc_wasmfonts_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 132,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/QWasmIntegrationPlugin_resources_2/.qt/rcc/qrc_wasmwindow_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 135,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Gui_resources_1/.qt/rcc/qrc_qpdf_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 135,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/Gui_resources_2/.qt/rcc/qrc_gui_shaders_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 145,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQml/Models/objects-Release/QmlModels_resources_1/.qt/rcc/qrc_qmake_QtQml_Models_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 152,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQml/objects-Release/QmlMeta_resources_1/.qt/rcc/qrc_qmake_QtQml_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 162,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Layouts/objects-Release/QuickLayouts_resources_1/.qt/rcc/qrc_qmake_QtQuick_Layouts_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 172,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Material/objects-Release/QuickControls2Material_resources_1/.qt/rcc/qrc_qmake_QtQuick_Controls_Material_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 172,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Material/objects-Release/QuickControls2Material_resources_2/.qt/rcc/qrc_QuickControls2Material_raw_qml_0_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 172,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/QuickControls2Material_resources_3/.qt/rcc/qrc_qtquickcontrols2materialstyle_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 172,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/QuickControls2Material_resources_4/.qt/rcc/qrc_qtquickcontrols2materialstyle_shaders_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 191,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/objects-Release/QuickControls2_resources_1/.qt/rcc/qrc_qmake_QtQuick_Controls_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 196,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/objects-Release/qtquickcontrols2plugin_init/qtquickcontrols2plugin_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 196,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/qtquickcontrols2plugin_resources_1/.qt/rcc/qrc_indirectBasic_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 206,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Basic/objects-Release/QuickControls2Basic_resources_1/.qt/rcc/qrc_qmake_QtQuick_Controls_Basic_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 206,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Basic/objects-Release/QuickControls2Basic_resources_2/.qt/rcc/qrc_QuickControls2Basic_raw_qml_0_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 206,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/QuickControls2Basic_resources_3/.qt/rcc/qrc_qtquickcontrols2basicstyle_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 213,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Templates/objects-Release/QuickTemplates2_resources_1/.qt/rcc/qrc_qmake_QtQuick_Templates_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 239,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/impl/objects-Release/QuickControls2Impl_resources_1/.qt/rcc/qrc_qmake_QtQuick_Controls_impl_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 239,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/impl/objects-Release/QuickControls2Impl_resources_2/.qt/rcc/qrc_QuickControls2Impl_raw_qml_0_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 249,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Material/impl/objects-Release/QuickControls2MaterialStyleImpl_resources_1/.qt/rcc/qrc_qmake_QtQuick_Controls_Material_impl_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 249,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Material/impl/objects-Release/QuickControls2MaterialStyleImpl_resources_2/.qt/rcc/qrc_QuickControls2MaterialStyleImpl_raw_qml_0_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 259,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Basic/impl/objects-Release/QuickControls2BasicStyleImpl_resources_1/.qt/rcc/qrc_qmake_QtQuick_Controls_Basic_impl_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 259,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Basic/impl/objects-Release/QuickControls2BasicStyleImpl_resources_2/.qt/rcc/qrc_QuickControls2BasicStyleImpl_raw_qml_0_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 269,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Shapes/objects-Release/QuickShapes_resources_1/.qt/rcc/qrc_qmake_QtQuick_Shapes_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 269,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/objects-Release/QuickShapes_resources_2/.qt/rcc/qrc_qtquickshapes_shaders_init.cpp.o",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6Core.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 272,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6Qml.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 273,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6Quick.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 273,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6Widgets.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6Core.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6Core.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6Core.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/libqtquick2plugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQml/libqmlplugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQml/Models/libmodelsplugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Layouts/libqquicklayoutsplugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Material/libqtquickcontrols2materialstyleplugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Basic/libqtquickcontrols2basicstyleplugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Templates/libqtquicktemplates2plugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/impl/libqtquickcontrols2implplugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Material/impl/libqtquickcontrols2materialstyleimplplugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Window/libquickwindowplugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/Basic/impl/libqtquickcontrols2basicstyleimplplugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Shapes/libqmlshapesplugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 278,
+				"fragment" : "-lembind",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 280,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/plugins/tls/libqcertonlybackend.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 280,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/plugins/imageformats/libqgif.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 280,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/plugins/imageformats/libqico.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 280,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/plugins/imageformats/libqjpeg.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 280,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/plugins/iconengines/libqsvgicon.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 280,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/plugins/imageformats/libqsvg.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 280,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/plugins/platforms/libqwasm.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 80,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6QuickLayouts.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 85,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6QuickControls2Material.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 90,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6QuickControls2Basic.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 115,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6QuickControls2BasicStyleImpl.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 105,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6QuickControls2MaterialStyleImpl.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 85,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/libqtquickcontrols2plugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Controls/impl/libqtquickcontrols2implplugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/Templates/libqtquicktemplates2plugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 85,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6QuickControls2.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 100,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6QuickControls2Impl.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 95,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6QuickTemplates2.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQuick/libqtquick2plugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQml/libqmlplugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 276,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml/QtQml/Models/libmodelsplugin.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 120,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6QuickShapes.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 273,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6Quick.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6QmlMeta.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6QmlModels.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 272,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6Qml.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 31,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6Network.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 291,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6BundledLibjpeg.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 296,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6Svg.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6OpenGL.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 53,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6Gui.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 305,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6BundledHarfbuzz.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 311,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6BundledFreetype.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 317,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6BundledLibpng.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 18,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6Core.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 330,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6BundledZLIB.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 336,
+				"fragment" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/lib/libQt6BundledPcre2.a",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "appQML_NSws",
+	"nameOnDisk" : "appQML_NSws.js",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files\\Generated",
+			"sourceIndexes" : 
+			[
+				0,
+				2,
+				3,
+				4,
+				15,
+				16,
+				17,
+				19,
+				21,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				1,
+				6,
+				8,
+				10,
+				12,
+				14
+			]
+		},
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				5,
+				7,
+				9,
+				11,
+				13
+			]
+		},
+		{
+			"name" : "Resources",
+			"sourceIndexes" : 
+			[
+				18,
+				20
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				22,
+				23,
+				24,
+				25,
+				26,
+				27
+			]
+		},
+		{
+			"name" : "Object Libraries",
+			"sourceIndexes" : 
+			[
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/appQML_NSws_autogen/mocs_compilation.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "main.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 347,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/meta_types/qt6appqml_nsws_metatypes.json.gen",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 348,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/appqml_nsws_qmltyperegistrations.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 352,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qt/rcc/qrc_qmake_QML_NSws.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 353,
+			"path" : "date.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 353,
+			"compileGroupIndex" : 0,
+			"path" : "date.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 353,
+			"path" : "firebase.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 353,
+			"compileGroupIndex" : 0,
+			"path" : "firebase.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 353,
+			"path" : "network.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 353,
+			"compileGroupIndex" : 0,
+			"path" : "network.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 353,
+			"path" : "emsdk.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 353,
+			"compileGroupIndex" : 0,
+			"path" : "emsdk.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 353,
+			"path" : "output.h",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 353,
+			"compileGroupIndex" : 0,
+			"path" : "output.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 358,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qt/rcc/qrc_appQML_NSws_raw_res_0.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 359,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/qrc_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 361,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qt/rcc/qmake_QML_NSws.qrc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 361,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/QML_NSws/qmldir",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 361,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qt/rcc/appQML_NSws_raw_res_0.qrc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 361,
+			"path" : "qml.qrc",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/appQML_NSws_autogen/timestamp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/meta_types/qt6appqml_nsws_metatypes.json.gen.rule",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/appqml_nsws_qmltyperegistrations.cpp.rule",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qt/rcc/qrc_qmake_QML_NSws.cpp.rule",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qt/rcc/qrc_appQML_NSws_raw_res_0.cpp.rule",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/appQML_NSws_autogen/timestamp.rule",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/WebAssembly_Qt_6_12_1_single_threaded-Release/meta_types/appQML_NSws_json_file_list.txt.rule",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 18,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6core_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 272,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6qml_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 272,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6network_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 273,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6quick_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 273,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6gui_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 273,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6opengl_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 273,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6widgets_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 276,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6qmlmeta_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 276,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6qmlmodels_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 276,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6quicklayouts_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 276,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6quickcontrols2material_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 276,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6quickcontrols2basic_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 276,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6quicktemplates2_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 276,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6quickcontrols2impl_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 276,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6quickcontrols2materialstyleimpl_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 276,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6quickcontrols2basicstyleimpl_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 276,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/metatypes/qt6quickshapes_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 280,
+			"isGenerated" : true,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/plugins/tls/objects-Release/QTlsBackendCertOnlyPlugin_init/QTlsBackendCertOnlyPlugin_init.cpp.o",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 280,
+			"isGenerated" : true,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/plugins/imageformats/objects-Release/QGifPlugin_init/QGifPlugin_init.cpp.o",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 280,
+			"isGenerated" : true,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/plugins/imageformats/objects-Release/QICOPlugin_init/QICOPlugin_init.cpp.o",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 280,
+			"isGenerated" : true,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/plugins/imageformats/objects-Release/QJpegPlugin_init/QJpegPlugin_init.cpp.o",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 280,
+			"isGenerated" : true,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/plugins/iconengines/objects-Release/QSvgIconPlugin_init/QSvgIconPlugin_init.cpp.o",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 280,
+			"isGenerated" : true,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/plugins/imageformats/objects-Release/QSvgPlugin_init/QSvgPlugin_init.cpp.o",
+			"sourceGroupIndex" : 5
+		},
+		{
+			"backtrace" : 280,
+			"isGenerated" : true,
+			"path" : "/Users/minagawa/Qt/6.12.1/wasm_singlethread/plugins/platforms/objects-Release/QWasmIntegrationPlugin_init/QWasmIntegrationPlugin_init.cpp.o",
+			"sourceGroupIndex" : 5
+		}
+	],
+	"type" : "EXECUTABLE"
+}

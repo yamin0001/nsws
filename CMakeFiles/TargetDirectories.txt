@@ -1,0 +1,16 @@
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/appQML_NSws.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/appQML_NSws_qmltyperegistration.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/all_qmltyperegistrations.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/appQML_NSws_copy_qml.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/appQML_NSws_copy_res.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/generate_qmlls_build_ini_file.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/generate_finalqtconf_appQML_NSws.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/all_aotstats.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/edit_cache.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/rebuild_cache.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/list_install_components.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/install.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/install/local.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/install/strip.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/appQML_NSws_autogen_timestamp_deps.dir
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/CMakeFiles/appQML_NSws_autogen.dir

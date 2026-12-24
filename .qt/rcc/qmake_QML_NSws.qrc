@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/QML_NSws">
+    <file alias="qmldir">/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/QML_NSws/qmldir</file>
+  </qresource>
+</RCC>
+

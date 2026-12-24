@@ -1,0 +1,14 @@
+-rootPath
+/Users/minagawa/nsws-src
+-cmake-output
+-output-file
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qt/qml_imports/appQML_NSws_conf.cmake
+-importPath
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release
+-importPath
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/QML_NSws
+-importPath
+/Users/minagawa/Qt/6.12.1/wasm_singlethread/qml
+-qrcFiles
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qt/rcc/qmake_QML_NSws.qrc
+/Users/minagawa/nsws-src/build/WebAssembly_Qt_6_12_1_single_threaded-Release/.qt/rcc/appQML_NSws_raw_res_0.qrc
