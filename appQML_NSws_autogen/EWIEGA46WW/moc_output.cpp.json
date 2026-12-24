@@ -1,0 +1,92 @@
+{
+    "classes": [
+        {
+            "className": "output",
+            "lineNumber": 9,
+            "object": true,
+            "qualifiedClassName": "output",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 16,
+                    "name": "timeCard_downloaded",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "year",
+                            "type": "int"
+                        },
+                        {
+                            "name": "month",
+                            "type": "int"
+                        },
+                        {
+                            "name": "input",
+                            "type": "QVariantList"
+                        },
+                        {
+                            "name": "mode_list",
+                            "type": "QStringListModel*"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 19,
+                    "name": "output_scheduleTxt",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "user_list",
+                            "type": "QStringListModel*"
+                        },
+                        {
+                            "name": "username",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 21,
+                    "name": "indexOf_user_list",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "array",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "y",
+                            "type": "int"
+                        },
+                        {
+                            "name": "m",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 24,
+                    "name": "output_timeCard",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "output.h",
+    "outputRevision": 69
+}

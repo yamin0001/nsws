@@ -1,0 +1,95 @@
+{
+    "classes": [
+        {
+            "className": "date",
+            "lineNumber": 10,
+            "object": true,
+            "qualifiedClassName": "date",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "year",
+                            "type": "int"
+                        },
+                        {
+                            "name": "month",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 28,
+                    "name": "date_changed",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "addMonth",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 30,
+                    "name": "setDaysInMonth",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "year",
+                            "type": "int"
+                        },
+                        {
+                            "name": "month",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 31,
+                    "name": "jumpDaysInMonth",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "year",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 32,
+                    "name": "setCurrentYearFromString",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "month",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 36,
+                    "name": "setCurrentMonthFromString",
+                    "returnType": "int"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "date.h",
+    "outputRevision": 69
+}

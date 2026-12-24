@@ -1,0 +1,426 @@
+{
+    "classes": [
+        {
+            "className": "firebase",
+            "lineNumber": 11,
+            "object": true,
+            "qualifiedClassName": "firebase",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 61,
+                    "name": "signUp_succeeded",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "email",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "username",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "is_mail_verified",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 62,
+                    "name": "signIn_succeeded",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "err",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 63,
+                    "name": "signUp_failed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 64,
+                    "name": "signIn_failed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "err",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 65,
+                    "name": "logIn_failed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "getName",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 66,
+                    "name": "get_myName_finished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 67,
+                    "name": "get_user_list_finished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "lineNumber": 68,
+                    "name": "schedule_init_finished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 8,
+                    "lineNumber": 69,
+                    "name": "get_shift_data_finished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "errorMsg",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 70,
+                    "name": "get_shift_data_failed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "number",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 71,
+                    "name": "get_annual_finished",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "mode",
+                            "type": "int"
+                        },
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "displayName",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "pass",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 11,
+                    "lineNumber": 75,
+                    "name": "signUp_signIn",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 12,
+                    "lineNumber": 78,
+                    "name": "set_myName_toLocalStorage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "year",
+                            "type": "int"
+                        },
+                        {
+                            "name": "month",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 13,
+                    "lineNumber": 81,
+                    "name": "schedule_init",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "year",
+                            "type": "int"
+                        },
+                        {
+                            "name": "month",
+                            "type": "int"
+                        },
+                        {
+                            "name": "names",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "days",
+                            "type": "QVariantList"
+                        },
+                        {
+                            "name": "shifts",
+                            "type": "QVariantList"
+                        },
+                        {
+                            "name": "plans",
+                            "type": "QVariantList"
+                        }
+                    ],
+                    "index": 14,
+                    "lineNumber": 84,
+                    "name": "regist_event",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "year",
+                            "type": "int"
+                        },
+                        {
+                            "name": "month",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 15,
+                    "lineNumber": 87,
+                    "name": "get_shift_data",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "group",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 16,
+                    "lineNumber": 90,
+                    "name": "list_by_group",
+                    "returnType": "QStringList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cells",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 17,
+                    "lineNumber": 93,
+                    "name": "calc_holiday",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "year",
+                            "type": "int"
+                        },
+                        {
+                            "name": "month",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 18,
+                    "lineNumber": 94,
+                    "name": "get_holiday_info",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "year",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 19,
+                    "lineNumber": 95,
+                    "name": "get_annual_holiday",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "year",
+                            "type": "int"
+                        },
+                        {
+                            "name": "month",
+                            "type": "int"
+                        },
+                        {
+                            "name": "day",
+                            "type": "int"
+                        },
+                        {
+                            "name": "type",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 20,
+                    "lineNumber": 96,
+                    "name": "regist_holiday",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "year",
+                            "type": "int"
+                        },
+                        {
+                            "name": "number",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 21,
+                    "lineNumber": 97,
+                    "name": "regist_annual_holiday_number",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "year",
+                            "type": "int"
+                        },
+                        {
+                            "name": "month",
+                            "type": "int"
+                        },
+                        {
+                            "name": "groupname",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "users",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 22,
+                    "lineNumber": 98,
+                    "name": "output_holidayCSV",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "to",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 23,
+                    "lineNumber": 101,
+                    "name": "byOne_append",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "index",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 24,
+                    "lineNumber": 102,
+                    "name": "byOne_remove",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "list",
+                            "type": "QVariantList"
+                        }
+                    ],
+                    "index": 25,
+                    "lineNumber": 103,
+                    "name": "byOne_modify",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "firebase.h",
+    "outputRevision": 69
+}
